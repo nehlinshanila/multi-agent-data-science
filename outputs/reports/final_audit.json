@@ -1,0 +1,15 @@
+{
+    "verdict": "GO",
+    "passed": 8,
+    "total": 8,
+    "checks": {
+        "correct_sample_count": true,
+        "correct_holdout_indices": true,
+        "correct_actual_labels": true,
+        "baseline_and_selected_model": true,
+        "all_metrics_present": true,
+        "valid_metric_ranges": true,
+        "valid_predictions": true,
+        "metrics_recomputed_correctly": true
+    }
+}

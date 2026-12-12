@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- /Users/nehlinshanila/Desktop/multi-agent-data-science/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/nehlinshanila/Desktop/multi-agent-data-science
+collecting ... collected 16 items
+
+tests/test_integrity.py::test_skill_loading[orchestrator] PASSED         [  6%]
+tests/test_integrity.py::test_skill_loading[data_loading] PASSED         [ 12%]
+tests/test_integrity.py::test_skill_loading[eda] PASSED                  [ 18%]
+tests/test_integrity.py::test_skill_loading[preprocessing] PASSED        [ 25%]
+tests/test_integrity.py::test_skill_loading[modeling] PASSED             [ 31%]
+tests/test_integrity.py::test_skill_loading[evaluation] PASSED           [ 37%]
+tests/test_integrity.py::test_skill_loading[critic] PASSED               [ 43%]
+tests/test_integrity.py::test_no_train_test_overlap PASSED               [ 50%]
+tests/test_integrity.py::test_target_excluded PASSED                     [ 56%]
+tests/test_integrity.py::test_stratified_split PASSED                    [ 62%]
+tests/test_integrity.py::test_correct_split_size PASSED                  [ 68%]
+tests/test_integrity.py::test_preprocessor_unfitted PASSED               [ 75%]
+tests/test_integrity.py::test_safe_feature_selection PASSED              [ 81%]
+tests/test_integrity.py::test_modeling_skill_configuration PASSED        [ 87%]
+tests/test_integrity.py::test_evaluation_blocked_by_critic PASSED        [ 93%]
+tests/test_integrity.py::test_critic_detects_overlap PASSED              [100%]
+
+============================== 16 passed in 1.27s ==============================

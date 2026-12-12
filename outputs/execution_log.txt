@@ -1,0 +1,72 @@
+[Agent initialized] orchestrator
+
+========================================
+MULTI-AGENT DATA SCIENCE SYSTEM
+Titanic Survival Prediction
+========================================
+[orchestrator] Stage 1: Data loading
+[Agent initialized] data_loading
+[data_loading] Dataset shape: (891, 12)
+[data_loading] Training samples: 712
+[data_loading] Hold-out samples: 179
+[data_loading] Stratified split completed successfully
+[orchestrator] Stage 2: Exploratory data analysis
+[Agent initialized] eda
+[eda] Training-only EDA completed
+[eda] Four visualizations saved
+[orchestrator] Stage 3: Preprocessing
+[Agent initialized] preprocessing
+[preprocessing] Numerical and categorical pipelines created
+[preprocessing] Target and identifier columns excluded
+[preprocessing] Preprocessor returned without fitting
+[orchestrator] Stage 4: Modeling
+[Agent initialized] modeling
+[modeling] Training DummyClassifier
+[modeling] Training LogisticRegression
+[modeling] Training RandomForest
+
+Cross-validation results:
+             model  accuracy  precision  recall     f1  roc_auc
+   DummyClassifier    0.6166     0.0000  0.0000 0.0000   0.5000
+LogisticRegression    0.8020     0.7652  0.6997 0.7301   0.8532
+      RandomForest    0.8020     0.7594  0.7106 0.7335   0.8625
+[modeling] Selected model: RandomForest
+[modeling] Selection metric: f1
+[modeling] Hold-out data was not used
+[orchestrator] Stage 5: Integrity audit
+[Agent initialized] critic
+
+=== CRITIC INTEGRITY AUDIT ===
+[PASS] no_train_test_overlap
+[PASS] target_excluded
+[PASS] index_alignment
+[PASS] stratified_distribution
+[PASS] correct_split_ratio
+[PASS] original_preprocessor_unfitted
+[PASS] model_pipeline
+[PASS] baseline_pipeline
+[PASS] safe_feature_selection
+[PASS] multiple_metrics
+[PASS] baseline_present
+[PASS] correct_cv_model_selection
+
+Checks passed: 12/12
+Verdict: GO
+[orchestrator] Stage 6: Save selected model
+[orchestrator] Stage 7: Final hold-out evaluation
+[Agent initialized] evaluation
+
+=== FINAL HOLD-OUT RESULTS ===
+          model  accuracy  precision  recall     f1  roc_auc
+DummyClassifier    0.6145     0.0000  0.0000 0.0000   0.5000
+   RandomForest    0.7933     0.7667  0.6667 0.7132   0.8271
+[evaluation] Hold-out evaluation completed
+[evaluation] No model retraining or tuning performed
+[evaluation] Evaluation artifacts saved
+
+========================================
+PIPELINE COMPLETED SUCCESSFULLY
+Selected model: RandomForest
+Integrity verdict: GO
+Artifacts saved in outputs/
+========================================

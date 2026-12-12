@@ -1,0 +1,19 @@
+{
+    "verdict": "GO",
+    "passed": 12,
+    "total": 12,
+    "checks": {
+        "no_train_test_overlap": true,
+        "target_excluded": true,
+        "index_alignment": true,
+        "stratified_distribution": true,
+        "correct_split_ratio": true,
+        "original_preprocessor_unfitted": true,
+        "model_pipeline": true,
+        "baseline_pipeline": true,
+        "safe_feature_selection": true,
+        "multiple_metrics": true,
+        "baseline_present": true,
+        "correct_cv_model_selection": true
+    }
+}
