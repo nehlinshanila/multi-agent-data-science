@@ -63,6 +63,20 @@ DummyClassifier    0.6145     0.0000  0.0000 0.0000   0.5000
 [evaluation] Hold-out evaluation completed
 [evaluation] No model retraining or tuning performed
 [evaluation] Evaluation artifacts saved
+[orchestrator] Stage 8: Post-evaluation audit
+[Agent initialized] critic
+
+=== POST-EVALUATION AUDIT ===
+[PASS] correct_sample_count
+[PASS] correct_holdout_indices
+[PASS] correct_actual_labels
+[PASS] baseline_and_selected_model
+[PASS] all_metrics_present
+[PASS] valid_metric_ranges
+[PASS] valid_predictions
+[PASS] metrics_recomputed_correctly
+Checks passed: 8/8
+Final verdict: GO
 
 ========================================
 PIPELINE COMPLETED SUCCESSFULLY

@@ -21,4 +21,4 @@ tests/test_integrity.py::test_modeling_skill_configuration PASSED        [ 87%]
 tests/test_integrity.py::test_evaluation_blocked_by_critic PASSED        [ 93%]
 tests/test_integrity.py::test_critic_detects_overlap PASSED              [100%]
 
-============================== 16 passed in 1.27s ==============================
+============================== 16 passed in 1.40s ==============================
