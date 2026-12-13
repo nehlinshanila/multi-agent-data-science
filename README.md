@@ -52,6 +52,10 @@ Executable YAML policies control data splitting,
 feature selection, imputation, cross-validation,
 evaluation metrics and integrity thresholds.
 
+## Demo Video
+
+https://youtu.be/6B5hIisf7xs
+
 ## Dataset
 
 Titanic passenger survival dataset.
@@ -247,10 +251,6 @@ independence between related passengers or travel groups.
 
 Python, Pandas, NumPy, Scikit-learn, Matplotlib,
 Seaborn, PyYAML, Joblib, Pytest and GitHub.
-
-## Demo Video
-
-Video link will be added before final submission.
 
 ## Author
 
